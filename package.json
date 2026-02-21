@@ -1,0 +1,24 @@
+{
+  "name": "translate-api-renovated",
+  "version": "1.0.0",
+  "description": "--- theme: orange --- 提到网络菩萨想必很多人都知道，没错说的就是cloudflare，他家的几乎所有产品，包括但不限于cdn、kv数据库、Pages、Workers都提供大量的免费资源，并鼓励人们白嫖，更重要的是免费额度很高，一般微小企业或个人工作室，不花一毛钱都能撑得起自己的业务。",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jianchang512/translate-api.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/jianchang512/translate-api/issues"
+  },
+  "homepage": "https://github.com/jianchang512/translate-api#readme",
+  "devDependencies": {
+    "wrangler": "^4.66.0"
+  }
+}

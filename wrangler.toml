@@ -1,0 +1,11 @@
+name = "translate-api"
+main = "index.js"
+compatibility_date = "2024-04-01"
+
+[ai]
+binding = "AI"
+
+[vars]
+# 默认密钥，建议部署后在 Cloudflare 控制台修改为 Secret
+SECRET_PASS = "123456"
+DEFAULT_MODEL = "@cf/meta/m2m100-1.2b"
